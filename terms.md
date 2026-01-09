@@ -2,17 +2,16 @@
 
 **Last updated: January 8, 2026**
 
-Please read these Terms of Service ("Terms") carefully before using VoCal ("the App").
+Please read these Terms of Service ("Terms") carefully before using VocalTune ("the App").
 
 ## Acceptance of Terms
 
-By downloading, installing, or using VoCal, you agree to be bound by these Terms. If you do not agree to these Terms, do not use the App.
+By downloading, installing, or using VocalTune, you agree to be bound by these Terms. If you do not agree to these Terms, do not use the App.
 
 ## Description of Service
 
-VoCal is a mobile application that allows you to apply vocal tuning effects to videos. The App includes features for:
+VocalTune is a mobile application that allows you to apply vocal tuning effects to videos. The App includes features for:
 - Applying pitch correction to vocals in videos
-- Separating audio into vocals and instrumentals
 - Recording new vocals
 - Applying audio effects (reverb, compression)
 
@@ -20,7 +19,7 @@ VoCal is a mobile application that allows you to apply vocal tuning effects to v
 
 ### Your Responsibility
 
-You retain all rights to the videos and audio you create, record, or process using VoCal. You are solely responsible for:
+You retain all rights to the videos and audio you create, record, or process using VocalTune. You are solely responsible for:
 
 - Ensuring you have the right to use any content you process
 - Complying with applicable copyright and intellectual property laws
@@ -30,16 +29,7 @@ You retain all rights to the videos and audio you create, record, or process usi
 
 We do not claim any ownership of your videos or audio. All processed content remains yours.
 
-## Credits and Purchases
-
-### Split Minutes
-
-The stem separation feature ("Split") requires processing minutes ("Credits"). You receive a free trial for your first split (up to 2 minutes). Additional minutes can be purchased through the App.
-
-- Credits are non-refundable except as required by applicable law
-- Credits do not expire
-- Credits are tied to your Apple ID
-- Restore purchases through the App if you reinstall or switch devices
+## Purchases
 
 ### Refunds
 
@@ -47,13 +37,9 @@ For refund requests, please contact Apple directly through your purchase history
 
 ## Third-Party Services
 
-### LALAL.AI
-
-The stem separation feature uses LALAL.AI's services. By using Split, you agree to LALAL.AI's terms of service. We are not responsible for LALAL.AI's processing or any limitations of their service.
-
 ### Apple Services
 
-In-app purchases are processed by Apple. Your use of in-app purchases is subject to Apple's Terms of Service.
+Purchases are processed by Apple. Your use of purchases is subject to Apple's Terms of Service.
 
 ## Prohibited Uses
 
