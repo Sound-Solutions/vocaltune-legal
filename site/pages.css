@@ -1,0 +1,87 @@
+/* Questions, Tune a video, VocalTune or Voloco: the home page's grid (two equal halves, 32 px between), so every
+   second column starts on the line it starts on there. */
+.pg main{padding-top:72px}
+.half{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:32px}
+.head{align-items:end}
+.pg h1{font-size:60px;line-height:1.02;text-wrap:balance}
+.lead{margin:0;font-size:21px;line-height:1.45;letter-spacing:-.01em;color:var(--text);text-wrap:pretty}
+.pg main p a,.pg main dd a,.pg main td a{color:var(--cyan)}
+.list{margin:72px 0 0;border-bottom:1px solid var(--line)}
+.list>.half{border-top:1px solid var(--line);padding:28px 0 30px}
+.list h2{font-size:25px;line-height:1.2;letter-spacing:-.025em;max-width:500px;text-wrap:balance}
+.list p{margin:0;font-size:18px;line-height:1.5;color:#D4D4D4;text-wrap:pretty}
+.list p+p{margin-top:10px}
+.close{padding:112px 0 128px;align-items:center}
+.close h2{font-size:48px;line-height:1.05;text-wrap:balance}
+.get{display:flex;align-items:center;gap:18px}
+.get img{height:54px;width:auto}
+.price{font-size:15px;line-height:1.35;color:var(--dim)}
+.price b{display:block;color:var(--text);font-size:19px;font-weight:600;letter-spacing:-.01em}
+
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Tune a video */
+.how{margin-top:80px;align-items:start}
+.phone{width:396px;padding:8px;background:#000;border:1px solid #333;border-radius:52px;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.screen{border-radius:43px;overflow:hidden;aspect-ratio:1320/2868}
+.screen img{width:100%;height:100%}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px minmax(0,1fr);padding:0 0 34px}
+.steps li::before{content:counter(s);font:600 40px/1 var(--head);letter-spacing:-.035em;color:var(--dim)}
+.steps h2{font-size:25px;line-height:1.2;letter-spacing:-.025em;padding-top:8px}
+.steps p{grid-column:2;margin:8px 0 0;font-size:18px;line-height:1.5;color:#D4D4D4;text-wrap:pretty}
+.sect{font-size:40px;line-height:1.05;margin-top:104px}
+.sect+.list{margin-top:32px}
+
+/* VocalTune or Voloco */
+.pick{margin-top:72px}
+.pick h2{font-size:32px;line-height:1.1}
+.pick ul{list-style:none;margin:18px 0 0;padding:0;font-size:19px;line-height:1.4}
+.pick li{border-top:1px solid var(--line);padding:14px 0;color:#D4D4D4}
+.pick .us h2{color:var(--cyan)}
+/* each row is its question with the two answers under it, on the same two halves as the lists above */
+.vs{display:block;margin-top:88px;font-size:18px;line-height:1.45}
+.vs thead,.vs tbody{display:block}
+.vs tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:32px;border-top:1px solid var(--line)}
+.vs tbody tr:last-child{border-bottom:1px solid var(--line)}
+.vs thead tr{border-top:0}
+.vs th,.vs td{text-align:left;vertical-align:top;padding:0 0 20px;font-weight:400;color:#D4D4D4;text-wrap:pretty}
+.vs thead th{font:600 32px/1.1 var(--head);letter-spacing:-.035em;color:var(--text)}
+.vs thead th:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.vs thead th:nth-child(2){color:var(--cyan)}
+.vs tbody th{grid-column:1/-1;padding:18px 0 4px;font-size:15px;color:var(--dim)}
+.from{margin:20px 0 0;font-size:15px;line-height:1.5;color:var(--dim)}
+
+@media (max-width:1100px){
+  .pg h1{font-size:48px}
+  .close h2{font-size:38px}
+  .phone{width:100%;max-width:396px}
+}
+@media (max-width:760px){
+  .pg main{padding-top:28px}
+  .pg h1{font-size:36px}
+  .half{grid-template-columns:minmax(0,1fr)}
+  .head{row-gap:16px}
+  .lead{font-size:18px}
+  .list{margin-top:36px}
+  .list>.half{row-gap:8px;padding:20px 0 22px}
+  .list h2,.steps h2{font-size:21px}
+  .list p,.steps p{font-size:17px}
+  .close{padding:72px 0 80px;row-gap:22px}
+  .close h2{font-size:32px}
+  .how{margin-top:40px;row-gap:44px}
+  .how .phone{order:1;margin:0 auto}
+  .steps li{grid-template-columns:40px minmax(0,1fr);padding-bottom:26px}
+  .steps li::before{font-size:30px}
+  .steps h2{padding-top:4px}
+  .sect{font-size:30px;margin-top:72px}
+  .sect+.list{margin-top:20px}
+  .pick{margin-top:40px;row-gap:36px}
+  .pick h2{font-size:26px}
+  .pick ul{font-size:17px;margin-top:12px}
+  .vs{margin-top:56px;font-size:16px}
+  .vs tr{column-gap:20px}
+  .vs thead th{font-size:21px;padding-bottom:12px}
+  .vs th,.vs td{padding-bottom:18px}
+  .vs tbody th{padding:14px 0 6px}
+}

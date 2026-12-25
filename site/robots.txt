@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vocaltune.soundsolutions.cc/sitemap.xml

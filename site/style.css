@@ -17,7 +17,7 @@ h1,h2{font-family:var(--head);font-weight:600;letter-spacing:-.035em;margin:0}
 .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;letter-spacing:-.01em}
 .brand img{width:28px;height:28px}
-.bar nav,footer nav{display:flex;gap:24px;font-size:14px;color:var(--dim)}
+.bar nav,footer nav{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px;color:var(--dim)}
 .bar nav .here{color:var(--text)}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;line-height:1.5;color:var(--dim)}
 footer div{display:flex;justify-content:space-between;gap:24px}

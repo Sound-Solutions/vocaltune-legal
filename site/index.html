@@ -15,6 +15,9 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"VocalTune","alternateName":"VocalTune: Pitch Correction","description":"Pitch correction for iPhone and iPad. Tunes the singing in a video or vocal recording you already made and puts it back in the video, in sync. Runs on the device, nothing is uploaded.","applicationCategory":"MultimediaApplication","operatingSystem":"iOS 26 or later, iPadOS 26 or later","url":"https://vocaltune.soundsolutions.cc/","installUrl":"https://apps.apple.com/us/app/vocaltune/id6757347332","image":"https://vocaltune.soundsolutions.cc/apple-touch-icon.png","offers":{"@type":"Offer","price":"9.99","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Sound Solutions LLC","url":"https://soundsolutions.cc"}}
+</script>
 <link rel="stylesheet" href="/style.css">
 <style>
 /* Every size is set in the page, so nothing moves when a picture arrives. */
@@ -66,6 +69,8 @@ h2{font-size:48px;line-height:1.05;text-wrap:balance}
 .facts dt,.facts dd{margin:0;padding:18px 0}
 .facts dt{color:var(--dim)}
 .facts dd{text-wrap:balance}
+.more{margin:22px 0 0;font-size:19px}
+.more a{grid-column:-2;color:var(--cyan)}
 .close{text-align:center;padding-bottom:136px}
 .close h2{font-size:64px}
 
@@ -110,7 +115,7 @@ h2{font-size:48px;line-height:1.05;text-wrap:balance}
 <div class="wrap">
 <header class="bar">
 <a class="brand" href="/"><img src="/assets/icon-84.png" width="28" height="28" alt="">VocalTune</a>
-<nav><a href="/support/">Support</a></nav>
+<nav><a href="/questions/">Questions</a><a href="/support/">Support</a></nav>
 </header>
 
 <main>
@@ -166,13 +171,15 @@ h2{font-size:48px;line-height:1.05;text-wrap:balance}
 <section>
 <h2>Before you buy</h2>
 <dl class="facts">
-<div class="half"><dt>Price</dt><dd>$9.99, paid once. No subscription.</dd></div>
+<div class="half"><dt>Price</dt><dd>$9.99, paid once. No subscription, no in-app purchases.</dd></div>
 <div class="half"><dt>Works on</dt><dd>iPhone and iPad with iOS 26 or later</dd></div>
 <div class="half"><dt>Tunes</dt><dd>Videos and vocal recordings up to 4 minutes</dd></div>
+<div class="half"><dt>Live tuning</dt><dd>No. It tunes after you record.</dd></div>
 <div class="half"><dt>Best with</dt><dd>One voice on its own. Music in the recording gets tuned too.</dd></div>
 <div class="half"><dt>Your recordings</dt><dd>Stay on your device. Nothing is uploaded.</dd></div>
 <div class="half"><dt>Account</dt><dd>None needed</dd></div>
 </dl>
+<p class="more half"><a href="/questions/">More questions, answered</a></p>
 </section>
 
 <section class="close">
@@ -185,7 +192,7 @@ h2{font-size:48px;line-height:1.05;text-wrap:balance}
 </main>
 
 <footer>
-<div><span>© 2026 Sound Solutions LLC</span><nav><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav></div>
+<div><span>© 2026 Sound Solutions LLC</span><nav><a href="/tune-a-video/">Tune a video</a><a href="/vocaltune-vs-voloco/">VocalTune or Voloco</a><a href="/questions/">Questions</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav></div>
 <p>Singing: <a href="https://doi.org/10.5281/zenodo.5578807">vocadito</a> (Bittner, Pasalo, Bosch, Meseguer-Brocal, Rubinstein), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Cut, tuned and mixed in VocalTune.</p>
 </footer>
 </div>
